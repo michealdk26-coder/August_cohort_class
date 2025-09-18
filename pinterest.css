@@ -1,0 +1,252 @@
+body{
+    width: auto;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;
+    /* width: auto; */
+    position: sticky;
+    top: 0;
+}
+
+
+.left{
+    display: flex;
+    align-items: center;
+    /* gap: 5px; */
+    padding: 5px 10px;
+    justify-content: center;
+}
+
+.color{
+    color: red;
+    /* font-size: 30px; */
+}
+
+.xplore{
+    padding: 5px 20px;
+    
+}
+
+.xplore:hover{
+    background-color: #f8f7f2;
+    border-radius: 25px;
+
+}
+
+
+.right{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+.notification{
+    position: relative;
+    padding: 15px 5px 5px 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    color: blue;
+}
+
+.notification:hover{
+    background-color: #F8F7F2;
+}
+
+.notify{
+    background-color: blue;
+    /* padding: 8px 10px; */
+    position: absolute;
+    margin-top: 17px;   
+    /* margin-left: -25px; */
+    font-size: 1px;
+    display: none;
+}
+
+.notification:hover .notify{
+    display: block;
+}
+
+.one{
+    background-color: red;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.two{
+    padding: 10px 10px;
+    border-radius: 10px;
+    color: black;
+}
+
+.idea{
+    font-size: 30px;
+}
+
+.img{
+    display: flex
+    
+}
+
+
+
+.God{
+    font-size: 35px;
+    
+}
+
+.email{
+    padding: 10px 10px;
+    border-radius: 10px;
+    height: 30px;
+    margin: 15px 15px;
+}
+
+.log{
+    background-color: red;
+    color: white;
+    border: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    height: 30px;
+}
+
+.ogo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+
+.cast{
+     padding: 10px 10px;
+    border-radius: 10px;
+    height: 30px;
+    margin: 15px 15px;
+}
+
+
+.bothy{
+    background-color: pink;
+    display: flex;
+}
+
+.red{
+    font-size: 60px;
+    color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 40px;
+    margin-left: -230px;
+}
+
+.blue{
+    font-size: 60px;
+    color: brown;
+    margin-left: -100px;
+
+}
+
+.yellow{
+    font-size: 30px;
+    color: brown;
+    margin-left: -140px;
+}
+
+.grey{
+    font-size: 30px;
+    color: brown;
+    margin-left: -170px;
+}
+
+.white{
+     font-size: 30px;
+    color: brown;
+    margin-left: -150px;
+}
+
+.green{
+    background-color: red;
+    color: white;
+    border: 1px solid;
+    border-radius: 20px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 5px;
+    margin: 55px 55px;
+    margin-left: -30px;
+}
+
+.mikr{
+    color: blue;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.mikr div:nth-child(1){
+    text-decoration: underline;
+}
+
+
+.emma{
+    background-color: #DAFFF6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.you{
+    color: #006b6c;
+    font-size: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 70px 0px 0px 30px;
+
+}
+
+.xup{
+    font-size: 30px;
+    color: #006b6c;
+    margin-left: 100px;
+}
+
+.goood{
+    font-size: 30px;
+    color: #006b6c;
+    margin-left: 170px;
+}
+
+.iloh{
+    background-color: red;
+    color: white;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    padding: 20px;
+    margin-right: 45px;
+    height: 35px;
+    
+    margin:30px;
+    margin-left: 240px;
+}

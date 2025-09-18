@@ -1,0 +1,62 @@
+body{
+    flex-direction: column;
+}
+
+.father {
+    display: flex;
+    /* gap: 10px; */
+}
+
+.child {
+    background-color: lightblue;
+    /* margin-right: 10px; */
+    width: 70px;
+    height: 300px;
+    border-radius: 10px;
+    opacity: 0.3;
+    animation: DIKE 1s ;
+}
+
+.grandchild{
+    background-color: lightpink;
+    /* margin-left: 10px; */
+    width: 70px;
+    height: 300px;
+    border-radius: 10px;
+    opacity: 0.3;
+}
+
+.great-grandchild{
+    background-color: lightblue;
+    margin-left: 30px;
+    width: 70px;
+    height: 300px;
+    border-radius: 10px;
+    opacity: 0.3;
+    /* transform: scale(); */
+    animation: DIKE 1s ease-in-out infinite alternate;
+}
+
+
+
+@keyframes DIKE {
+    to{
+        background-color: #4AECFF;
+        opacity: 1;
+    }
+
+    From{
+        opacity: 0.3;
+    }
+}
+
+@keyframes micheal {
+    to{
+        background-color: #FF3981;
+        opacity: 1;
+    }
+
+    From{
+        opacity: 0.3;
+    }
+}

@@ -1,0 +1,160 @@
+body{
+    background-color: #D2D2D2;
+}
+
+.{
+    background-color: #D2D2D2;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    height: 10vh;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    justify-content: center;
+
+}
+
+.personal{
+    position: relative;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    right: 0;
+    height: 70px;
+}
+.personal:hover{
+    height: 70px;
+    background-color: #f7f6f2;
+    padding-left: 10px;
+    margin: 10px;
+    
+}
+
+.personal:hover .person{
+    display: block;
+    margin-top: 270px;
+    margin-left: -60px;
+}
+
+.person{
+    background-color: white;
+    color: blue;
+    gap: 10px;
+    display: absolute;
+    display: none;
+}
+
+.Business{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Developer{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.learn{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.log{
+    color: blue;
+    background-color: white;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    margin: none;
+
+}
+.right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+}
+
+.Sign{
+    color: white;
+    font-size: 18px;
+    background-color: #0066F5;
+    padding: 15px 15PX;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin: 0;
+}
+/* 
+.goal{
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.put{
+    color: #082552;
+    font-size: 80px;
+    font-weight: bolder;
+}
+
+.inev{
+    color: #082552;
+    font-size: 30px;
+}
+
+.argue{
+    display: flex;
+    align-items: center;
+    gap: 155px;
+}
+.email{
+    height: 50px;
+    width: 2000px;
+    align-items: center;
+    font-size: 30px;
+    padding: 10px;
+    width: 100px;
+    margin: 0;
+    border-radius: 10px;
+}
+
+.ema{
+    background-color: #0066f5;
+    color: white;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.video{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.video img{
+  filter: blur(1px);  
+} */
+
+

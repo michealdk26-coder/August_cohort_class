@@ -1,0 +1,105 @@
+.mother{
+    display: flex;
+    padding: 0px 25px 0px 0px;
+    margin: 0px 25px 0px opx;
+    gap: 50px;
+}
+
+.mother-container{
+
+    margin: 10px 10px 10px 10px;
+    
+    
+}
+ 
+.edit{
+    width: 400px;
+    height: 30px;
+    border: 1px solid gray;
+    background-color: white;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 10px;
+} 
+
+.start{
+    width: 400px;
+    height: 30px;
+    border: 1px solid grey;
+    background-color: white;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.manage{
+    width: 400px;
+    height: 30px;
+    border: 1px solid grey;
+    background-color: white;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.social{
+    width: 400px;
+    height: 30px;
+    border: 1px solid grey;
+    background-color: white;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.planning{
+    width: 400px;
+    height: 30px;
+    border: 1px solid grey;
+    background-color: white;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Get-started{
+    width: 400px;
+    height: 10px;
+    border: 1px solid grey;
+    background-color: azure;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .first{
+   display: flex;    
+}
+.second{
+    display: flex;
+
+} */
+
+.right{
+    display: flex;
+    background-color: yellow;
+    border: 12px solid yellow;
+}

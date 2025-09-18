@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    width: 100%;
+    /* overflow: hidden; */
+    background-color: #CECACD;
+    border: none;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    align-items: center;
+    max-width:100%;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    height: 10vh;
+    background-color: #CECACD;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: gray;
+    cursor: pointer;
+    margin-left: 200px;
+    margin-top: -30px;
+}
+
+.logo {
+    display: none;
+}
+.menu {
+    display: none;
+}
+.right {
+    margin-right: 200px;
+    display: flex;
+    gap: 15px;
+    margin-top: -30px;
+}
+
+.right button:first-child {
+    border: none;
+    color: #0066f5;
+    background-color: #CECACD;
+    padding: 10px 8px;
+    font-weight: bold;
+
+}
+.right button:last-child {
+    border: none;
+    background-color: #0066f5;
+    color: white;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.main-container {
+    display: flex;
+}
+.left-side {
+    width: 50%;
+    height: 700px;
+    /* /ter;
+    text-align: center; */
+}
+.intro { 
+    font-size: 80px;
+    font-weight: bold;
+    color: #092452;
+    margin-top: 150px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.der {
+    font-size: 30px;
+    color: gray;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    width: 70%;
+    margin-left: 110px;
+}
+
+.loginarea {
+    margin-top: 30px;
+    margin-left: 110px;
+    display: flex;
+    gap: 20px;
+
+}
+.email {
+    width: 250px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+}
+.start {
+    border: none;
+    background-color: #0066f5;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.small {
+    margin-left: 110px;
+    margin-top: 20px;
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.video-side {
+    width: 50%;
+    height: 700px;
+
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+    ;
+}

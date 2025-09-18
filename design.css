@@ -1,0 +1,27 @@
+ .card {
+            background-color: white;
+            border-radius: 10px;
+            width: 150px;
+            height: 200px;
+            display: flex;
+            /* flex-direction:column; */
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .new {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: #ff4444;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8em;
+        }
+        .designbtn{
+           /* color: #ff4444; */
+           background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+        }

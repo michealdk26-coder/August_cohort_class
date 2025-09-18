@@ -1,0 +1,119 @@
+.father{
+    display: flex;
+    /* align-items: center; */
+    justify-content:space-between;
+    width: auto;
+}
+
+.hike{
+    width: 500px;
+    height: 150px;
+    transform: rotate(90deg);
+    animation: siuu 10s ease infinite;
+}
+
+@keyframes siuu {
+    to{
+        transform: rotate(-180deg);
+    }
+}
+
+.circle{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: red;
+    transform: scale(0.5);
+    animation: messi 5s ease-in-out alternate infinite;
+}
+
+@keyframes jog {
+    to{
+        transform: scale(5.0);
+        background-color: purple;
+    }
+    
+}
+
+@keyframes messi {
+    to{
+        transform: scale(2.5);
+        background-color: indigo;
+    }
+}
+
+
+.igbo{
+    height: 100px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: skew(25deg);
+    animation: suarez 10s ease-in infinite alternate;
+}
+
+@keyframes suarez {
+    to{
+        transform: skew(170deg);
+    }
+}
+
+.boys{
+    margin-top: 700px;
+    transition: cubic-bezier(1, 0, 0, 1);
+    transform: translate(10px);
+    animation: boys 10s ease-out alternate-reverse infinite;
+}
+
+@keyframes boys {
+    to{
+       transform: translate(70px);
+    }
+
+}
+
+/* .rectangle{
+    width: 100px;
+    height: 100px;
+    transform: scale(10px);
+    background-color: black;
+    animation: viu 10s ease infinite alternate;
+    margin-top: 200px;
+}
+
+@keyframes viu {
+    to{
+        transform: scale(100vw);
+        background-color: red;
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+    }
+    
+} */
+
+
+
+
+.rectangle{
+    width: 200px;
+    height: 100px;
+    background-color: green;
+    margin-top: 30px;
+    /* transform: skew(170deg); */
+    transform: translate    (0);
+    animation: run 5s ease alternate infinite ;
+}
+
+
+@keyframes run {
+    to{
+        transform: translate(90vw);
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background-color: indigo;
+        
+    }
+}
